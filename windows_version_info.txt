@@ -1,0 +1,31 @@
+# UTF-8
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(3, 0, 0, 0),
+    prodvers=(3, 0, 0, 0),
+    mask=0x3F,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo([
+      StringTable(
+        '040904B0',
+        [
+          StringStruct('CompanyName', 'Bharat Bhushan'),
+          StringStruct('FileDescription', 'Chikoo PDF Tool'),
+          StringStruct('FileVersion', '3.0.0.0'),
+          StringStruct('InternalName', 'Chikoo PDF Tool'),
+          StringStruct('LegalCopyright', 'Copyright (c) 2026 Bharat Bhushan'),
+          StringStruct('OriginalFilename', 'Chikoo PDF Tool.exe'),
+          StringStruct('ProductName', 'Chikoo PDF Tool'),
+          StringStruct('ProductVersion', '3.0.0.0'),
+        ]
+      )
+    ]),
+    VarFileInfo([VarStruct('Translation', [1033, 1200])])
+  ]
+)
